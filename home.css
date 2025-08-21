@@ -1,0 +1,9 @@
+body{
+    padding: 0;
+    margin: 0;
+
+} 
+.outer-space{
+    background-color: red;
+    height: 10px;
+}

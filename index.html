@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            font-family:
+                "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto,
+                "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+        }
+
+        .bg-body-secondary {
+            --bs-bg-opacity: 1;
+            background-color: rgb(233 236 239) !important;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .login-card {
+            background-color: whitesmoke;
+            height: 25em;
+            width: 23em;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            padding: 0.5em;
+        }
+
+        .login-card p {
+            text-align: center;
+            color: rgba(33, 37, 41, 0.75);
+        }
+
+        @media (max-width: 480px) {
+            .bg-body-secondary {
+                padding: 0;
+                align-items: stretch;
+            }
+
+            .login-card {
+                height: 100vh;
+                background-color: whitesmoke;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-body-secondary">
+    <div class="login-card">
+        <p>Sign in to start your session</p>
+    </div>
+</body>
+
+</html>
